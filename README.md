@@ -1,188 +1,114 @@
-# 👋 Olá, eu sou Carlos Matheus
+# Carlos Matheus
 
-### 🧑‍💻 Desenvolvedor Backend Júnior | Python | FastAPI | SQL
+### Desenvolvedor Backend Júnior | Python | FastAPI | SQL
 
-📍 Curitiba – PR
+Curitiba, Paraná, Brasil
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** e estou em transição de carreira para a área de Tecnologia da Informação, com foco em **desenvolvimento backend, APIs e bancos de dados**.
+Sou formado em **Análise e Desenvolvimento de Sistemas** e direciono minha carreira para o desenvolvimento backend, com foco em Python, APIs REST e bancos de dados relacionais.
 
-Minha trajetória profissional no Exército Brasileiro contribuiu para desenvolver disciplina, responsabilidade, trabalho em equipe e capacidade de atuar sob pressão. Atualmente, aplico essas características no desenvolvimento de software e na evolução contínua das minhas habilidades técnicas.
+Minha experiência profissional anterior no Exército Brasileiro contribuiu para desenvolver habilidades de liderança, organização, responsabilidade e trabalho em equipe. Atualmente, aplico essas experiências na minha trajetória em tecnologia, buscando evoluir continuamente como desenvolvedor.
 
-Tenho como foco construir aplicações com **código organizado, baixo acoplamento, responsabilidades bem definidas e preocupação com testes e manutenção**.
-
----
-
-## 🚀 Sobre mim
-
-- 🎓 **Análise e Desenvolvimento de Sistemas** — Estácio
-- 🐍 Foco em **Python e desenvolvimento Backend**
-- ⚡ Desenvolvimento de **APIs REST com FastAPI**
-- 🗄️ Experiência prática com **SQL, MySQL e PostgreSQL**
-- 🔗 Integração com bancos de dados utilizando **SQLAlchemy**
-- 🧪 Desenvolvimento de **testes unitários com Pytest e Mocks**
-- 🏗️ Estudo e aplicação de **SOLID, DI, DIP e arquitetura em camadas**
-- 🔐 Interesse em **autenticação, autorização e segurança de APIs**
-- 📚 Em constante evolução em **engenharia de software e bancos de dados**
+Tenho interesse em desenvolver aplicações com código organizado, responsabilidades bem definidas e atenção à qualidade, testabilidade e manutenção do software.
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e conhecimentos
 
-### 🐍 Backend
+**Backend**
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" />
-</p>
+Python · FastAPI · REST APIs · Pydantic
 
-**Python • FastAPI • REST APIs • Pydantic**
+**Bancos de dados e ORM**
 
-### 🗄️ Bancos de Dados
+SQL · MySQL · SQLite · SQLAlchemy · Modelagem de dados
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" />
-</p>
+**Testes**
 
-**SQL • MySQL • PostgreSQL • SQLite • Modelagem de Dados • SQLAlchemy**
+Pytest · Testes unitários · Testes de integração · Mocks
 
-### 🧪 Testes
+**Ferramentas**
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="40" />
-</p>
+Git · GitHub · Docker · Alembic
 
-**Pytest • Unit Tests • Mock • Test Doubles**
+**Arquitetura e boas práticas**
 
-### 🏗️ Arquitetura e Boas Práticas
-
-**SOLID • Dependency Injection • Dependency Inversion Principle • Arquitetura em Camadas • Separação de Responsabilidades • Baixo Acoplamento • Tipagem**
-
-### 🔧 Ferramentas
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" />
-</p>
-
-**Git • GitHub • Docker • VS Code**
+Programação Orientada a Objetos · SOLID · Dependency Injection · Dependency Inversion · Repository Pattern · Arquitetura em camadas · Separação de responsabilidades
 
 ---
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
-### 🎫 Sistema de Chamados
+### Sistema de Chamados — API REST
 
-Sistema de gerenciamento de chamados desenvolvido para praticar conceitos de **Backend, APIs REST e bancos de dados relacionais**.
+Projeto de estudos desenvolvido para praticar o desenvolvimento de APIs REST, integração com bancos de dados e implementação de regras de negócio utilizando Python e FastAPI.
 
-**Tecnologias:**
+**Principais funcionalidades:**
+- Autenticação de usuários.
+- Criação e gerenciamento de chamados.
+- Controle de status e níveis de suporte.
+- Atribuição e reatribuição de chamados.
+- Consultas e filtros.
 
-`Python` `FastAPI` `SQL` `MySQL` `JWT`
+**Tecnologias:** Python, FastAPI, SQL e MySQL.
 
-Principais funcionalidades:
+[Consultar código-fonte](https://github.com/carlosmathh/sistema_de_chamados)
 
-- Autenticação de usuários
-- Criação e gerenciamento de chamados
-- Controle de status
-- Diferentes níveis de suporte
-- Regras de negócio para atribuição e reatribuição
-- Consultas e filtros de chamados
-- API REST
+### Sistema de Chamados — Nova Implementação e Arquitetura
 
----
+Projeto de estudos desenvolvido como uma evolução da implementação anterior, com foco no aprimoramento da arquitetura, organização do código e testabilidade.
 
-### 🔄 Refatoração do Sistema de Chamados
+**Principais conceitos aplicados:**
+- Arquitetura em camadas e Repository Pattern.
+- Injeção e inversão de dependências.
+- Princípios SOLID e Protocols.
+- Separação de responsabilidades.
+- Testes unitários, de integração e de rotas.
+- Mocks para isolamento de dependências.
 
-Projeto desenvolvido posteriormente como evolução do sistema anterior, com foco em **qualidade de código, arquitetura e testabilidade**.
+**Tecnologias:** Python, FastAPI, SQLAlchemy, MySQL, SQLite e Pytest.
 
-**Tecnologias:**
-
-`Python` `FastAPI` `SQLAlchemy` `Pytest` `Mock`
-
-Conceitos aplicados:
-
-- Arquitetura em camadas
-- Repository Pattern
-- Injeção de Dependências
-- Dependency Inversion Principle
-- SOLID
-- Separação de responsabilidades
-- Testes unitários
-- Mocks e protocolos
-- SQLAlchemy ORM
-
-O projeto representa minha evolução de uma implementação inicialmente mais simples para uma arquitetura com maior **baixo acoplamento e facilidade de manutenção e testes**.
+[Consultar código-fonte](https://github.com/carlosmathh/proj_estudo_chamados)
 
 ---
 
-## 📚 Atualmente estudando
+## Estudos atuais
 
-Meu foco atual está dividido principalmente entre **Backend, Bancos de Dados e Engenharia de Software**.
+Atualmente, estou aprofundando meus conhecimentos em três áreas:
 
-### 🐍 Backend
+**Backend**
+- Desenvolvimento de APIs com FastAPI.
+- Autenticação, autorização e segurança.
+- Testes automatizados.
 
-- FastAPI
-- APIs REST
-- Autenticação e autorização
-- Pydantic
-- Dependency Injection
-- Arquitetura de aplicações
-- Testes automatizados
+**Bancos de dados**
+- SQL avançado e otimização de consultas.
+- Modelagem e normalização.
+- Transações, índices e desempenho.
 
-### 🗄️ Banco de Dados
-
-- SQL avançado
-- JOINs e agregações
-- Subqueries
-- CTEs
-- EXISTS vs IN
-- Índices e `EXPLAIN`
-- Performance de consultas
-- Modelagem e normalização
-- Integração de bancos relacionais com aplicações Python
-
-### 🏗️ Engenharia de Software
-
-- SOLID
-- DIP
-- Repository Pattern
-- Protocols
-- Separação de responsabilidades
-- Baixo acoplamento
-- Testabilidade
-- Boas práticas de desenvolvimento
+**Engenharia de software**
+- Arquitetura de aplicações.
+- Princípios SOLID e padrões de projeto.
+- Qualidade de código e testabilidade.
 
 ---
 
-## 🎯 Objetivo profissional
+## Objetivo profissional
 
-Busco uma oportunidade como **Desenvolvedor Backend Júnior**, onde possa trabalhar principalmente com **Python, APIs e bancos de dados**, contribuindo com o time enquanto continuo evoluindo minha experiência profissional.
+Busco minha primeira oportunidade como **Desenvolvedor Backend Júnior**, com foco em Python, APIs e bancos de dados relacionais.
 
-Tenho especial interesse por ambientes nos quais possa aprofundar meus conhecimentos em **Backend, SQL, arquitetura de software e engenharia de dados**.
+Quero contribuir com o desenvolvimento de soluções, aprender com profissionais experientes e continuar evoluindo tecnicamente por meio de desafios reais.
 
----
 
-## 📫 Vamos nos conectar?
+## Contato
 
 <p align="left">
   <a href="https://www.linkedin.com/in/carlos-matheus-prog/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:carlosmathhh@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-<a href="https://github.com/carlosmathh" target="_blank">
+  <a href="https://github.com/carlosmathh" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
----
-
-## 📊 GitHub
-
-![Carlos GitHub stats](https://github-readme-stats.vercel.app/api?username=carlosmathh&show_icons=true&theme=dracula)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=carlosmathh&layout=compact&theme=dracula)
